@@ -1,0 +1,27 @@
+{
+  "expo": {
+    "name": "BudgetFlow",
+    "slug": "budgetflow-native",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "light",
+    "splash": {
+      "image": "./assets/splash-icon.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#071224"
+    },
+    "assetBundlePatterns": ["**/*"],
+    "ios": {
+      "supportsTablet": false,
+      "bundleIdentifier": "com.budgetflow.mobile"
+    },
+    "android": {
+      "package": "com.budgetflow.mobile",
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/icon.png",
+        "backgroundColor": "#071224"
+      }
+    }
+  }
+}

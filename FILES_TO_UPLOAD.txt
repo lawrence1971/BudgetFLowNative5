@@ -1,0 +1,28 @@
+Upload these to the root of your new GitHub repo:
+
+App.js
+app.json
+babel.config.js
+package.json
+README.md
+START_HERE.md
+GITHUB_INSTALL.md
+WORKFLOW_UPLOAD_FIX.md
+COPY_THIS_WORKFLOW_TO_GITHUB.yml
+assets/icon.png
+assets/splash-icon.png
+
+GitHub workflow:
+
+If your upload includes hidden folders, also upload:
+.github/workflows/release-android-apk.yml
+.github/workflows/build-android-apk.yml
+
+If you do not see the hidden .github folder, create this file inside GitHub:
+.github/workflows/release-android-apk.yml
+
+Then paste the contents of:
+COPY_THIS_WORKFLOW_TO_GITHUB.yml
+
+After that:
+Actions > Release Android APK > Run workflow > Releases > BudgetFlow.apk
